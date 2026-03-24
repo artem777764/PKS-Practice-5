@@ -1,0 +1,38 @@
+[
+  {
+    "client_name": "ООО «Вектор»",
+    "debt_amount": 250000.00,
+    "days_overdue": 0,
+    "payment_history": "regular"
+  },
+  {
+    "client_name": "ООО «Альфа»",
+    "debt_amount": 120000.50,
+    "days_overdue": 10,
+    "payment_history": "regular"
+  },
+  {
+    "client_name": "ООО «Бета»",
+    "debt_amount": 750000.00,
+    "days_overdue": 45,
+    "payment_history": "irregular"
+  },
+  {
+    "client_name": "ООО «Гамма»",
+    "debt_amount": 520000.00,
+    "days_overdue": 20,
+    "payment_history": "irregular"
+  },
+  {
+    "client_name": "ООО «Дельта»",
+    "debt_amount": 30000.00,
+    "days_overdue": 5,
+    "payment_history": "regular"
+  },
+  {
+    "client_name": "ООО «Омега»",
+    "debt_amount": 900000.00,
+    "days_overdue": 0,
+    "payment_history": "irregular"
+  }
+]
